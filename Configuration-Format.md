@@ -25,8 +25,10 @@ The config file itself is considered a container, however this is implicit, and 
 
 ## Example
 
-Here is an example ZoesteriaConfig file <p/>
-`example.cfg` <p/>
+Here is an example ZoesteriaConfig file
+<p/>
+`example.cfg`
+<p/>
 ```py
 # this is a container
 myContainer = {
