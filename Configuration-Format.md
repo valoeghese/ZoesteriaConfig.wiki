@@ -50,3 +50,5 @@ myContainer = {
   ]
   myDataValue = 4.5;
 }
+
+someOtherDataValue = false;
