@@ -12,7 +12,7 @@ Inline comments are also part of the config format, and are specified by the has
 ## Containers
 
 **Containers** are ZoesteriaConfig's equivalent of java's "maps," json's "objects," and python's "dictionaries." They are data objects which contain `key = value` pairs of data entries. They are designated via *braces*: `{}`.
-<br/>
+<p/>
 The config file itself is considered a container, however this is implicit, and braces are not used to show this.
 
 ## Lists
