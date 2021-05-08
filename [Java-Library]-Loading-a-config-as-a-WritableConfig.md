@@ -1,4 +1,4 @@
-# Loading a config file
+# Loading and Reading a config file
 
 **This page is not complete!**
 
