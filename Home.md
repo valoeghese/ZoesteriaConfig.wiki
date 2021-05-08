@@ -6,12 +6,14 @@
 
 Get it on Half of 2's Maven using gradle:
 
-Add to repositories:
+Add the maven to repositories:
 
 ```gradle
-maven {
-	name = 'HalfOf2'
-	url = 'https://storage.googleapis.com/devan-maven/'
+repositories {
+	maven {
+		name = 'HalfOf2'
+		url = 'https://storage.googleapis.com/devan-maven/'
+	}
 }
 ```
 
